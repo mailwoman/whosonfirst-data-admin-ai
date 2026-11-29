@@ -9,6 +9,18 @@
     "geom:bbox":"-63.10103,18.18483,-63.10103,18.18483",
     "geom:latitude":18.18483,
     "geom:longitude":-63.10103,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Bungalows",
+    "gn:country_code":"AI",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3573494,
+    "gn:latitude":18.18483,
+    "gn:longitude":-63.10103,
+    "gn:modification_date":"2018-06-08",
+    "gn:name":"Bungalows",
+    "gn:timezone":"America/Anguilla",
     "iso:country":"AI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85667721 (Blowing Point), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3573494: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3573494"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895008509,
-    "wof:lastmodified":1795735206,
+    "wof:lastmodified":1795932327,
     "wof:name":"Bungalows",
     "wof:parent_id":85667721,
     "wof:placetype":"locality",
