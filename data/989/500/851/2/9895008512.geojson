@@ -9,6 +9,18 @@
     "geom:bbox":"-63.04941,18.23603,-63.04941,18.23603",
     "geom:latitude":18.23603,
     "geom:longitude":-63.04941,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Brimegin",
+    "gn:country_code":"AI",
+    "gn:dem":46,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11881216,
+    "gn:latitude":18.23603,
+    "gn:longitude":-63.04941,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Brimegin",
+    "gn:timezone":"America/Anguilla",
     "iso:country":"AI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85667775 (The Valley), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881216: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881216"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895008512,
-    "wof:lastmodified":1795735206,
+    "wof:lastmodified":1795932327,
     "wof:name":"Brimegin",
     "wof:parent_id":85667775,
     "wof:placetype":"locality",
